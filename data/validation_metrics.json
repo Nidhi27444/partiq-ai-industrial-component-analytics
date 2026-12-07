@@ -1,0 +1,8 @@
+{
+  "classification_accuracy": 1.0,
+  "classification_macro_f1": 1.0,
+  "cost_mae_eur": 1.2909595516717318,
+  "baseline_mae_eur": 11.977978723404256,
+  "cost_r2": 0.9863359510200717,
+  "test_rows": 94
+}
